@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7ef">
+  <meta name="description" content="在线听读《声律启蒙》和古诗。国风插画、同步字幕和普通话朗读，打开即可选集。">
+  <meta property="og:title" content="小小声律书房">
+  <meta property="og:description" content="《声律启蒙》上下卷与经典古诗，站内看视频或只听声音。">
+
+  <title>小小声律书房 · 在线看与听</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="media.js?v=3"></script>
+  <script defer src="library.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#library">跳到选集</a>
+  <header class="shell header">
+    <a class="brand" href="#top"><span class="seal" aria-hidden="true">韵</span>小小声律书房</a>
+    <nav aria-label="站内导航">
+      <a href="#library">全部选集</a>
+      <a href="#read">亲子共读</a>
+      <button class="share" type="button" id="share" hidden>复制分享链接</button>
+    </nav>
+  </header>
+  <main class="shell">
+    <section class="watch" id="watch" aria-labelledby="page-title">
+      <div class="watch-copy">
+        <p class="eyebrow">在书房里看与听</p>
+        <h1 id="page-title">云对雨，<br>雪对风<span>。</span></h1>
+        <p class="intro">《声律启蒙》上下卷与经典古诗。看国风插画，跟着字幕念，也可以放下手机，光听声音。</p>
+        <a class="secondary" href="#library">按韵部选集</a>
+      </div>
+      <div class="player" aria-label="书房播放器">
+        <div class="media-stage" id="media-stage">
+          <video id="video" poster="bookshop.jpg" controls playsinline webkit-playsinline x5-playsinline preload="none" aria-label="一东朗读视频">
+            当前浏览器暂无法播放，请更新浏览器后再试。
+          </video>
+          <div class="listen-panel" id="listen-panel" hidden>
+            <span class="seal sound-seal" aria-hidden="true">听</span>
+            <p id="listen-title">一东</p>
+            <button class="primary" id="play-audio" type="button">播放声音</button>
+            <div class="seek">
+              <time id="elapsed">0:00</time>
+              <input id="seek" type="range" min="0" max="1000" value="0" aria-label="播放进度">
+              <time id="length">0:00</time>
+            </div>
+          </div>
+        </div>
+        <div class="player-bar">
+          <div class="now">
+            <strong id="playing-title">一东</strong>
+            <span id="playing-detail">《声律启蒙》上卷</span>
+          </div>
+          <div class="modes" aria-label="播放模式">
+            <button id="video-mode" type="button" aria-pressed="true">看视频</button>
+            <button id="audio-mode" type="button" aria-pressed="false">只听声音</button>
+          </div>
+        </div>
+        <p id="play-error" class="play-error" role="status" hidden></p>
+      </div>
+    </section>
+
+    <section id="library" class="library" aria-labelledby="library-title">
+      <div class="heading">
+        <h2 id="library-title">选集</h2>
+        <p id="catalog-info">《声律启蒙》与经典古诗</p>
+      </div>
+      <div id="controls" hidden>
+        <div class="tabs" id="tabs" aria-label="内容分类"></div>
+        <label class="search"><span class="glass" aria-hidden="true"></span><span class="visually-hidden">搜索选集</span><input id="query" type="search" placeholder="搜一东、咏鹅、李白…" autocomplete="off"></label>
+      </div>
+      <p class="results" id="results" aria-live="polite"></p>
+      <div id="catalog" class="catalog"></div>
+      <noscript><p>请开启 JavaScript 后使用分类选集和播放模式。</p></noscript>
+    </section>
+
+    <section class="read" id="read" aria-labelledby="read-title">
+      <div>
+        <p class="eyebrow">和宝宝一起</p>
+        <h2 id="read-title">今天念这几句</h2>
+        <p>大人可以先听一小段，再面对宝宝慢慢念两句。中间停一停，等他咿呀回应，你也学学他的声音。</p>
+      </div>
+      <figure class="reading">
+        <blockquote>云对雨，雪对风，晚照对晴空。<br>来鸿对去燕，宿鸟对鸣虫。</blockquote>
+        <figcaption>车万育《声律启蒙》上卷 · 一东</figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer class="shell footer">
+    <p>公版原文整理自 chinese-poetry · 普通话亲子讲读（合成配音）· 国风插画配字幕</p>
+    <a href="#top">返回顶部</a>
+  </footer>
+  <div id="status" role="status" class="toast" hidden></div>
+</body>
+</html>
